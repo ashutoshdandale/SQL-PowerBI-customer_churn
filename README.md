@@ -20,18 +20,6 @@
 
 
 
-"C:\Users\ashut\OneDrive\Pictures\Screenshots\Screenshot 2026-12-08 210553.png"
-
-
-
-[📥 View Real-World Problem Solutions (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Real%20world%20problem%20solution.pdf)
-
-[▶️ Watch Customer Churn Analysis Project Video (MP4)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Screen%20Recording%202026-12-08%20210358.mp4)
-
-
-[▶️ Watch Customer Churn Analysis Project Video (MP4)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Screen%20Recording%202026-12-09%20000459.mp4)
-
-
 [📥 Download Customer Churn Dataset (Excel)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/customer-churn%20Data%20set.xlsx)
 
 
