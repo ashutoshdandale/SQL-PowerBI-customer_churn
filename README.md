@@ -1,5 +1,5 @@
 # sql-powerBI-Customer-Churn
-## 📄 Customer Churn Data Analysis Report
+
 
 ## Project staructure
 
