@@ -5,11 +5,17 @@
 
 [📥 Download Customer Churn Analysis Report (PDF)](Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
 
- [📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sqlpowebicustomer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
+
+
+[▶️ Watch Screen Recording (MP4)](Screen%20Recording%202026-12-08%20210358.mp4)
+
+
+[▶️ Watch Screen Recording (MP4)](Screen%20Recording%202026-12-09%20000459.mp4)
 
 
 
-[📥 Customer Churn Analysis  storytelling (PDF)](https://github.com/ashutoshdandale/sql-powebcustomer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Storytelling.pdf)
+
+"C:\Users\ashut\OneDrive\Pictures\Screenshots\Screenshot 2026-12-08 210553.png"
 
 
 
