@@ -49,12 +49,42 @@
 
 <img src="Screenshot%202026-12-09%20220034.png" width="700" alt="Customer Churn Project Screenshot">
 
+# 📊 Customer Support and Churn Analysis
 
+## Project Overview
+This project analyzes customer support and churn using SQL Server and Power BI. It focuses on customer satisfaction, payment delays, spending, tenure, and customer behavior.
 
+## Business Problems
+- Customer churn and retention.
+- Poor customer support.
+- Payment delays.
+- Low customer satisfaction.
+- Different customer behavior across issue categories.
 
+## Project Objectives
+- Analyze customer churn patterns.
+- Understand customer support issues.
+- Compare customer tenure and spending.
+- Explore CSAT scores and payment delays.
+- Identify areas for improving customer retention.
 
+## Dashboard Features
+- KPI Cards
+- Gauge Chart
+- Customer Location Map
+- Donut Chart
+- Column Chart
+- Pie Chart
+- Interactive Filters
 
+## Tools Used
+- Microsoft Excel
+- SQL Server Management Studio
+- Microsoft Power BI
+- GitHub
 
+## Conclusion
+This project helps understand customer behavior and churn patterns through SQL analysis and an interactive Power BI dashboard. The insights can support better customer service and customer retention decisions.
 
 ### customer-churn-analysis/
 ### ├── Customer Churn Analysis – Data Analysis Repor...   # Truncated filename in screenshot
