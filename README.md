@@ -4,11 +4,11 @@
 
 
 
-[📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
-[📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
+[📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sql-powebicustomer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
 
 
 
+[📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Storytelling.pdf)
 
 
 
