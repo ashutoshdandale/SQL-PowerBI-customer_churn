@@ -18,6 +18,7 @@
 [▶️ Watch Screen Recording (MP4)](Screen%20Recording%202026-12-09%20000459.mp4)
 
 
+[📥 View SQL Server Queries (sql.sql)](SQL/sql.sql)
 
 
 [📥 Download Customer Churn Dataset (Excel)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/customer-churn%20Data%20set.xlsx)
