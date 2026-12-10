@@ -3,25 +3,25 @@
 
 ## Project Structure
 
-## [📥 Download Customer Churn Analysis Report (PDF)](Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
+### [📥 Download Customer Churn Analysis Report (PDF)](Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
 
 
 
 
-## [📥 Download Customer Churn Data Storytelling Report (PDF)](Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Storytelling.pdf)
+### [📥 Download Customer Churn Data Storytelling Report (PDF)](Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Storytelling.pdf)
 
-## [📥 Download Real-World Problem Solutions (PDF)](Real%20world%20problem%20solution.pdf)
+### [📥 Download Real-World Problem Solutions (PDF)](Real%20world%20problem%20solution.pdf)
 
-## [▶️ Watch Screen Recording (MP4)](Screen%20Recording%202026-12-08%20210358.mp4)
-
-
-## [▶️ Watch Screen Recording (MP4)](Screen%20Recording%202026-12-09%20000459.mp4)
+### [▶️ Watch Screen Recording (MP4)](Screen%20Recording%202026-12-08%20210358.mp4)
 
 
-## [📥 View SQL Server Queries (sql.sql)](SQL/sql.sql)
+### [▶️ Watch Screen Recording (MP4)](Screen%20Recording%202026-12-09%20000459.mp4)
 
 
-## [📥 Download Customer Churn Dataset (Excel)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/customer-churn%20Data%20set.xlsx)
+### [📥 View SQL Server Queries (sql.sql)](SQL/sql.sql)
+
+
+### [📥 Download Customer Churn Dataset (Excel)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/customer-churn%20Data%20set.xlsx)
 
 
 
