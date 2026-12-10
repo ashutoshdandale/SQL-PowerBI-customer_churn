@@ -1,7 +1,7 @@
 # sql-powerBI-Customer-Churn
 ## 📄 Customer Churn Data Analysis Report
 
-
+## Project staructure
 
 [📥 Download Customer Churn Analysis Report (PDF)](Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
 
