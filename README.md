@@ -4,7 +4,7 @@
 
 
 
-[📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sql-powebicustomer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
+## [📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sqlpowebicustomer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
 
 
 
@@ -18,7 +18,7 @@
 
 
 [▶️ Watch Customer Churn Analysis Project Video (MP4)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Screen%20Recording%202026-12-09%20000459.mp4)
-## 📊 Customer Churn Dataset
+
 
 [📥 Download Customer Churn Dataset (Excel)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/customer-churn%20Data%20set.xlsx)
 
