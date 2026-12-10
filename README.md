@@ -38,6 +38,17 @@
 4. Click the **Download** icon (⬇️).
 5. Your PDF will be downloaded to your computer.
 
+
+
+
+
+
+
+
+
+
+
+<img src="https://raw.githubusercontent.com/ashutoshdandale/sql-powebi-customer_churn/main/Screenshot%20(339).png" width="700" alt="Project Screenshot">
 ### customer-churn-analysis/
 ### ├── Customer Churn Analysis – Data Analysis Repor...   # Truncated filename in screenshot
 ### ├── Customer Churn Analysis – Data Storytelling.pdf
