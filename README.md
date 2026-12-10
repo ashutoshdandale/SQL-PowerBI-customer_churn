@@ -12,6 +12,8 @@
 
 
 
+[📥 View Real-World Problem Solutions (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Real%20world%20problem%20solution.pdf)
+
 
 
 
