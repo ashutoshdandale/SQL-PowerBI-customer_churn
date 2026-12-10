@@ -8,7 +8,7 @@
 
 
 
-[📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Storytelling.pdf)
+[📥 Customer Churn Analysis  storytelling (PDF)](https://github.com/ashutoshdandale/sql-powebcustomer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Storytelling.pdf)
 
 
 
