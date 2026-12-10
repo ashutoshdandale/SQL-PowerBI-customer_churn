@@ -46,9 +46,7 @@
 
 
 
-## 📸 Project Screenshot
 
-<img src="https://raw.githubusercontent.com/ashutoshdandale/sql-powebi-customer_churn/main/Screenshot%20(420).png" width="700" alt="Customer Churn Analysis Screenshot">
 
 
 ### customer-churn-analysis/
