@@ -15,6 +15,7 @@
 [📥 View Real-World Problem Solutions (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Real%20world%20problem%20solution.pdf)
 
 
+[▶️ Watch Customer Churn Analysis Project Video (MP4)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Screen%20Recording%202026-12-08%20210358.mp4)
 
 
 ## customer-churn-analysis/
