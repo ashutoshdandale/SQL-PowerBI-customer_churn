@@ -42,7 +42,11 @@
 
 
 
+<img src="Screenshot%202026-12-08%20210553.png" width="700" alt="Customer Churn Project Screenshot">
 
+
+
+<img src="Screenshot%202026-12-09%20220034.png" width="700" alt="Customer Churn Project Screenshot">
 
 
 
