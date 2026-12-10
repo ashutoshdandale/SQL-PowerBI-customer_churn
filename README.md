@@ -50,7 +50,7 @@
 <img src="Screenshot%202026-12-09%20220034.png" width="700" alt="Customer Churn Project Screenshot">
 
 
-### customer-churn-analysis/
+### customer-churn-analysis
 ### ├── Customer Churn Analysis – Data Analysis Repor...   # Truncated filename in screenshot
 ### ├── Customer Churn Analysis – Data Storytelling.pdf
 ### ├── README.md
