@@ -5,7 +5,7 @@
 
 📑 [View Customer Churn Data Analysis Report (PDF)](Reports/Customer-Churn-Data-Analysis-Report.pdf)
 
-
+https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf
 
 
 
