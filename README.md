@@ -98,8 +98,8 @@
 ### - GitHub
 
 # Auther
-## Data analysis | Customer Churn
+## Data analysis | Customer Churn Analysis 
 
 ## Conclusion
-This project helps understand customer behavior and churn patterns through SQL analysis and an interactive Power BI dashboard. The insights can support better customer service and customer retention decisions.
+### This project helps understand customer behavior and churn patterns through SQL analysis and an interactive Power BI dashboard. The insights can support better customer service and ### customer retention decisions.
 
