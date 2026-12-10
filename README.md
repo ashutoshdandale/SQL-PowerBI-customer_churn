@@ -3,13 +3,8 @@
 
 
 
-📑 [View Customer Churn Data Analysis Report (PDF)](Reports/Customer-Churn-Data-Analysis-Report.pdf)
 
-"C:\Users\ashut\Documents\Customer Churn Analysis – Data Analysis Report.pdf"
-
-## 📄 Data Analysis Report
-
-[View Customer Churn Analysis Report (PDF)](Customer-Churn-Data-Analysis-Report.pdf)
+[📥 View Customer Churn Analysis Report (PDF)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Customer%20Churn%20Analysis%20%E2%80%93%20Data%20Analysis%20Report.pdf)
 
 
 
