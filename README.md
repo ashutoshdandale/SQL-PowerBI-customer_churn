@@ -17,6 +17,27 @@
 [▶️ Watch Customer Churn Analysis Project Video (MP4)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Screen%20Recording%202026-12-08%20210358.mp4)
 
 
+[▶️ Watch Customer Churn Analysis Project Video (MP4)](https://github.com/ashutoshdandale/sql-powebi-customer_churn/blob/main/Screen%20Recording%202026-12-09%20000459.mp4)
+
+
+
+
+
+
+
+
+
+
+
+
+### 📥 How to Download the PDF
+
+1. Click the PDF link.
+2. Click **Raw** at the top.
+3. The PDF will open.
+4. Click the **Download** icon (⬇️).
+5. Your PDF will be downloaded to your computer.
+
 ### customer-churn-analysis/
 ### ├── Customer Churn Analysis – Data Analysis Repor...   # Truncated filename in screenshot
 ### ├── Customer Churn Analysis – Data Storytelling.pdf
